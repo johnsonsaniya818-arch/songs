@@ -1,0 +1,67 @@
+#api call for registration
+###
+POST http://127.0.0.1:8000/register/
+Content-Type: application/json
+
+{
+    "username":"java",
+    "password":"Password@123",
+    "email":"p@gmail.com"
+}
+
+#api call for token
+###
+POST http://127.0.0.1:8000/token/
+Content-Type: application/json
+
+{
+    "username":"django",
+    "password":"Password@123"
+}
+
+#api call for creating songs 
+###
+POST http://127.0.0.1:8000/songs/
+Content-Type: application/json
+Authorization: Token f4a0c018fff1b485f13a7f369a12941836f1ccd3
+
+{
+    "name":"kili",
+    "film":"rathinnommirvedam",
+    "director":"manu",
+    "duration":150
+}
+
+#api call for reterive songs
+###
+GET http://127.0.0.1:8000/songs/
+Accept: application/json
+Authorization: Basic java:Password@123
+
+#api call for reterive one song
+###
+GET http://127.0.0.1:8000/songs/1/
+Accept: application/json
+Authorization: Token f4a0c018fff1b485f13a7f369a12941836f1ccd3
+
+#api call for update their data
+###
+PATCH  http://127.0.0.1:8000/songs/2/
+Content-Type: application/json
+Authorization: Token 1ce796447d5e03f1266ba2e95da52c69e8fbe671
+
+{
+
+    "director":"binu",
+    "duration":120
+}
+
+#api call for delete
+###
+DELETE http://127.0.0.1:8000/songs/1/
+Content-Type: application/json
+Authorization: Basic java:Password@123
+
+
+
+
